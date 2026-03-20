@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyB2-YjphwMjERuA-a06rpE1Tity_xy_PdQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>632314407249</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.paragongame.hubz</string>
+	<key>PROJECT_ID</key>
+	<string>gate-of-old-kingdom</string>
+	<key>STORAGE_BUCKET</key>
+	<string>gate-of-old-kingdom.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:632314407249:ios:6ad6d612991acf46d78b70</string>
+</dict>
+</plist>
